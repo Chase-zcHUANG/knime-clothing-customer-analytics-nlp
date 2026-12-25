@@ -41,4 +41,4 @@ Precision, recall, and F1 treat **not recommended** as the positive class. Under
 4. Update the three CSV Reader paths and the optional Excel Writer path.
 5. Execute the workflow and open the scorer, decision-tree, topic, and heatmap views.
 
-The workflow was created with KNIME 5.12. For GitHub.
+The workflow was created with KNIME 5.12.
