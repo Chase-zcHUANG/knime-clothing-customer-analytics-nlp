@@ -1,5 +1,5 @@
 # knime-clothing-customer-analytics-nlp
-Data analytics and NLP on women's online clothing shopping data, built with KNIME.
+Data analytics and NLP on women's online clothing shopping data, built with KNIME. This project analyzes women's e-commerce clothing reviews to understand customer dissatisfaction and predict whether a customer will recommend a product. The main focus is the NLP workflow used to transform unstructured review text into sentiment, classification, and topic features.
 ## NLP workflow
 
 The text-processing pipeline includes:
